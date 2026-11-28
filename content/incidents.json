@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T22:45:01.250Z",
+  "updatedAt": "2026-11-28T21:46:18.818Z",
   "days": 90,
   "sources": [
     "Google Cloud",
@@ -11,12 +11,102 @@
   "outages": [
     {
       "provider": "Twilio",
+      "name": "SMS Delivery Delays from Twilio to MTN Ethiopia",
+      "url": "https://stspg.io/ynhyryz1z671",
+      "impact": "minor",
+      "startedAt": "2026-11-28T06:40:46.506-08:00",
+      "outageMinutes": 309,
+      "tailMinutes": 124
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "Increased HTTP 5xx Errors in Bangkok, Thailand region",
+      "url": "https://www.cloudflarestatus.com/incidents/gi1o8ptw764t",
+      "impact": "minor",
+      "startedAt": "2026-11-28T14:33:43.305Z",
+      "outageMinutes": 33,
+      "tailMinutes": null
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "Email Delivery Delays",
+      "url": "https://www.cloudflarestatus.com/incidents/27xnfvjy0n6j",
+      "impact": "critical",
+      "startedAt": "2026-11-28T07:21:21.338Z",
+      "outageMinutes": 122,
+      "tailMinutes": null
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "Elevated Errors for Cloudflare Workers Subrequests",
+      "url": "https://www.cloudflarestatus.com/incidents/j7ihgms4mvhb",
+      "impact": "minor",
+      "startedAt": "2026-11-28T04:45:43.228Z",
+      "outageMinutes": 53,
+      "tailMinutes": 7
+    },
+    {
+      "provider": "Twilio",
+      "name": "Email Delivery Delays to Apple Private Relay Addresses",
+      "url": "https://stspg.io/t6wqb6v4410n",
+      "impact": "minor",
+      "startedAt": "2026-11-27T20:11:29.250-08:00",
+      "outageMinutes": 777,
+      "tailMinutes": null
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Status From Twilio Toll-Free to US/CA Carriers",
+      "url": "https://stspg.io/lpls35w8mbw6",
+      "impact": "minor",
+      "startedAt": "2026-11-27T19:53:11.886-08:00",
+      "outageMinutes": 166,
+      "tailMinutes": 92
+    },
+    {
+      "provider": "Twilio",
+      "name": "MMS Delivery Status From Twilio Long Code to US/CA Carriers",
+      "url": "https://stspg.io/z6kc8xc5l037",
+      "impact": "minor",
+      "startedAt": "2026-11-27T13:11:02.770-08:00",
+      "outageMinutes": 296,
+      "tailMinutes": 177
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Status From Twilio Short-Code to US/CA Carriers",
+      "url": "https://stspg.io/vmh0kp4xg1kq",
+      "impact": "minor",
+      "startedAt": "2026-11-27T11:11:34.000-08:00",
+      "outageMinutes": 579,
+      "tailMinutes": 394
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Status From Twilio Long-Codes to US/CA Carriers",
+      "url": "https://stspg.io/3wycnywz5m3h",
+      "impact": "minor",
+      "startedAt": "2026-11-27T10:30:05.000-08:00",
+      "outageMinutes": 603,
+      "tailMinutes": 396
+    },
+    {
+      "provider": "Twilio",
       "name": "Issue Affecting Bulk Messaging and Twilio Email",
       "url": "https://stspg.io/q3vwm7gqy658",
       "impact": "minor",
       "startedAt": "2026-11-27T10:23:24.082-08:00",
       "outageMinutes": 171,
       "tailMinutes": 35
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Status From Twilio Toll-Free to US/CA Carriers",
+      "url": "https://stspg.io/gyrgw2z3kzpz",
+      "impact": "minor",
+      "startedAt": "2026-11-27T09:40:40.000-08:00",
+      "outageMinutes": 490,
+      "tailMinutes": 241
     },
     {
       "provider": "Twilio",
@@ -28,6 +118,24 @@
       "tailMinutes": null
     },
     {
+      "provider": "Twilio",
+      "name": "MMS Delivery Status From Twilio Short-Code to US/CA Carriers",
+      "url": "https://stspg.io/4ytn0nz8xcgp",
+      "impact": "minor",
+      "startedAt": "2026-11-27T08:57:50.733-08:00",
+      "outageMinutes": 522,
+      "tailMinutes": 236
+    },
+    {
+      "provider": "Twilio",
+      "name": "MMS Delivery Status From Twilio Toll-Free to US/CA Carriers",
+      "url": "https://stspg.io/jbf2vqmwn628",
+      "impact": "minor",
+      "startedAt": "2026-11-27T08:53:22.467-08:00",
+      "outageMinutes": 472,
+      "tailMinutes": 240
+    },
+    {
       "provider": "Cloudflare",
       "name": "Cloudflare University website unavailable",
       "url": "https://www.cloudflarestatus.com/incidents/955xa7dtx0ca",
@@ -35,114 +143,6 @@
       "startedAt": "2026-11-27T14:49:03.546Z",
       "outageMinutes": 16,
       "tailMinutes": null
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays from Twilio to Izzi Mexico",
-      "url": "https://stspg.io/xkkw0lh2ttmb",
-      "impact": "minor",
-      "startedAt": "2026-11-27T04:10:31.899-08:00",
-      "outageMinutes": 439,
-      "tailMinutes": 122
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays from Twilio to Vodafone and Tismi United Kingdom",
-      "url": "https://stspg.io/9q03b85kpbc1",
-      "impact": "minor",
-      "startedAt": "2026-11-27T03:23:46.643-08:00",
-      "outageMinutes": 442,
-      "tailMinutes": 242
-    },
-    {
-      "provider": "Anthropic",
-      "name": "Degraded performance for Claude Fable 5.2",
-      "url": "https://stspg.io/n4l14k7m49zw",
-      "impact": "major",
-      "startedAt": "2026-11-27T10:34:01.796Z",
-      "outageMinutes": 16,
-      "tailMinutes": 9
-    },
-    {
-      "provider": "Twilio",
-      "name": "MMS Delivery Delays from a Subset of Twilio Long Codes to GCI United States",
-      "url": "https://stspg.io/7hkn8yf0vc8x",
-      "impact": "minor",
-      "startedAt": "2026-11-26T18:20:41.288-08:00",
-      "outageMinutes": 748,
-      "tailMinutes": 164
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays from Twilio to OneNZ New Zealand",
-      "url": "https://stspg.io/bk5cbp5q1s8j",
-      "impact": "minor",
-      "startedAt": "2026-11-26T17:15:26.316-08:00",
-      "outageMinutes": 609,
-      "tailMinutes": 366
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to AT&T Mexico",
-      "url": "https://stspg.io/x6c34mr50tbd",
-      "impact": "minor",
-      "startedAt": "2026-11-26T14:16:45.828-08:00",
-      "outageMinutes": 306,
-      "tailMinutes": 121
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Cloudflare Dashboard and Cloudflare API service issues",
-      "url": "https://www.cloudflarestatus.com/incidents/xiqj67vl5pqm",
-      "impact": "major",
-      "startedAt": "2026-11-26T16:03:50.006Z",
-      "outageMinutes": 133,
-      "tailMinutes": 98
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays from Twilio to Multiple Networks in Bahrain",
-      "url": "https://stspg.io/krpzh4mqjsbl",
-      "impact": "minor",
-      "startedAt": "2026-11-26T07:46:20.337-08:00",
-      "outageMinutes": 225,
-      "tailMinutes": 126
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Workers AI - Deepseek Flash increased errors",
-      "url": "https://www.cloudflarestatus.com/incidents/6crqy1zulybd",
-      "impact": "minor",
-      "startedAt": "2026-11-26T14:41:21.826Z",
-      "outageMinutes": 1,
-      "tailMinutes": null
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "AI Gateway – Elevated errors for Gemini 4 models using Unified Billing",
-      "url": "https://www.cloudflarestatus.com/incidents/filussqshtfq",
-      "impact": "minor",
-      "startedAt": "2026-11-26T14:19:51.141Z",
-      "outageMinutes": 227,
-      "tailMinutes": 87
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Cloudflare Billing Issues",
-      "url": "https://www.cloudflarestatus.com/incidents/qlwszxx4667e",
-      "impact": "minor",
-      "startedAt": "2026-11-26T09:28:58.472Z",
-      "outageMinutes": 9,
-      "tailMinutes": 9
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "RealTimeKit Recording Delays",
-      "url": "https://www.cloudflarestatus.com/incidents/mkudgr09g9ax",
-      "impact": "minor",
-      "startedAt": "2026-11-26T09:26:11.090Z",
-      "outageMinutes": 39,
-      "tailMinutes": 1
     }
   ]
 }
