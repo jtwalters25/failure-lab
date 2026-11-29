@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:46:18.818Z",
+  "updatedAt": "2026-11-29T21:48:46.489Z",
   "days": 90,
   "sources": [
     "Google Cloud",
@@ -9,6 +9,60 @@
     "Twilio"
   ],
   "outages": [
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Delays from Twilio to Lycamobile France",
+      "url": "https://stspg.io/mbt8j419mlgl",
+      "impact": "minor",
+      "startedAt": "2026-11-29T00:15:14.141-08:00",
+      "outageMinutes": 122,
+      "tailMinutes": 6
+    },
+    {
+      "provider": "GitHub",
+      "name": "Incident with Actions",
+      "url": "https://stspg.io/16fzv2z31r0q",
+      "impact": "minor",
+      "startedAt": "2026-11-29T03:22:08.204Z",
+      "outageMinutes": 26,
+      "tailMinutes": 6
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "Availability issues affecting Workers AI Deepgram models",
+      "url": "https://www.cloudflarestatus.com/incidents/l5uf6ck9jgpb",
+      "impact": "minor",
+      "startedAt": "2026-11-29T02:54:01.999Z",
+      "outageMinutes": 31,
+      "tailMinutes": 10
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "Elevated error rates on subset of R2 requests",
+      "url": "https://www.cloudflarestatus.com/incidents/l6xx47tc04v3",
+      "impact": "minor",
+      "startedAt": "2026-11-28T22:23:57.940Z",
+      "outageMinutes": 44,
+      "tailMinutes": 30
+    },
+    {
+      "provider": "Twilio",
+      "name": "MMS Delivery Status From Twilio Short-Codes to US/CA Carriers",
+      "url": "https://stspg.io/t7ccw4n8px5w",
+      "impact": "minor",
+      "startedAt": "2026-11-28T09:15:19.000-08:00",
+      "outageMinutes": 473,
+      "tailMinutes": null
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Receipt Delays from Twilio to Safaricom Kenya",
+      "url": "https://stspg.io/c31gg6w2lqzz",
+      "impact": "minor",
+      "startedAt": "2026-11-28T07:08:32.072-08:00",
+      "outageMinutes": 897,
+      "tailMinutes": 420
+    },
     {
       "provider": "Twilio",
       "name": "SMS Delivery Delays from Twilio to MTN Ethiopia",
@@ -89,60 +143,6 @@
       "startedAt": "2026-11-27T10:30:05.000-08:00",
       "outageMinutes": 603,
       "tailMinutes": 396
-    },
-    {
-      "provider": "Twilio",
-      "name": "Issue Affecting Bulk Messaging and Twilio Email",
-      "url": "https://stspg.io/q3vwm7gqy658",
-      "impact": "minor",
-      "startedAt": "2026-11-27T10:23:24.082-08:00",
-      "outageMinutes": 171,
-      "tailMinutes": 35
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Status From Twilio Toll-Free to US/CA Carriers",
-      "url": "https://stspg.io/gyrgw2z3kzpz",
-      "impact": "minor",
-      "startedAt": "2026-11-27T09:40:40.000-08:00",
-      "outageMinutes": 490,
-      "tailMinutes": 241
-    },
-    {
-      "provider": "Twilio",
-      "name": "RCS Message Delivery Failures",
-      "url": "https://stspg.io/fqzbq2wdh05w",
-      "impact": "minor",
-      "startedAt": "2026-11-27T09:18:34.610-08:00",
-      "outageMinutes": 35,
-      "tailMinutes": null
-    },
-    {
-      "provider": "Twilio",
-      "name": "MMS Delivery Status From Twilio Short-Code to US/CA Carriers",
-      "url": "https://stspg.io/4ytn0nz8xcgp",
-      "impact": "minor",
-      "startedAt": "2026-11-27T08:57:50.733-08:00",
-      "outageMinutes": 522,
-      "tailMinutes": 236
-    },
-    {
-      "provider": "Twilio",
-      "name": "MMS Delivery Status From Twilio Toll-Free to US/CA Carriers",
-      "url": "https://stspg.io/jbf2vqmwn628",
-      "impact": "minor",
-      "startedAt": "2026-11-27T08:53:22.467-08:00",
-      "outageMinutes": 472,
-      "tailMinutes": 240
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Cloudflare University website unavailable",
-      "url": "https://www.cloudflarestatus.com/incidents/955xa7dtx0ca",
-      "impact": "minor",
-      "startedAt": "2026-11-27T14:49:03.546Z",
-      "outageMinutes": 16,
-      "tailMinutes": null
     }
   ]
 }
