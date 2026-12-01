@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T21:48:46.489Z",
+  "updatedAt": "2026-12-01T04:46:30.409Z",
   "days": 90,
   "sources": [
     "Google Cloud",
@@ -9,6 +9,96 @@
     "Twilio"
   ],
   "outages": [
+    {
+      "provider": "Cloudflare",
+      "name": "Network Performance Issues in Seoul, South Korea",
+      "url": "https://www.cloudflarestatus.com/incidents/16xh271yzdvu",
+      "impact": "minor",
+      "startedAt": "2026-12-01T00:00:00.000Z",
+      "outageMinutes": 126,
+      "tailMinutes": null
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "Cloudflare Workers API errors during script uploads",
+      "url": "https://www.cloudflarestatus.com/incidents/zjz0mjlrqcm1",
+      "impact": "minor",
+      "startedAt": "2026-11-30T23:31:16.510Z",
+      "outageMinutes": 17,
+      "tailMinutes": 2
+    },
+    {
+      "provider": "Twilio",
+      "name": "Verification Inquiry Creation Failures",
+      "url": "https://stspg.io/t4nrfy1m64ht",
+      "impact": "minor",
+      "startedAt": "2026-11-30T13:08:38.791-08:00",
+      "outageMinutes": 52,
+      "tailMinutes": 26
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Status From Twilio Toll-Free to US/CA Carriers",
+      "url": "https://stspg.io/v0xpv34hk838",
+      "impact": "minor",
+      "startedAt": "2026-11-30T10:12:01.709-08:00",
+      "outageMinutes": 617,
+      "tailMinutes": 475
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Delays from Twilio to 1&1 Germany",
+      "url": "https://stspg.io/kylzykk72g95",
+      "impact": "minor",
+      "startedAt": "2026-11-30T08:10:43.463-08:00",
+      "outageMinutes": 380,
+      "tailMinutes": 239
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "R2 elevated 500 errors",
+      "url": "https://www.cloudflarestatus.com/incidents/41yg9vcjbt2a",
+      "impact": "minor",
+      "startedAt": "2026-11-30T12:30:21.123Z",
+      "outageMinutes": 52,
+      "tailMinutes": 24
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "Network Performance Issues in Paris, France",
+      "url": "https://www.cloudflarestatus.com/incidents/sq6rtkl7zldz",
+      "impact": "minor",
+      "startedAt": "2026-11-30T10:16:00.000Z",
+      "outageMinutes": 5,
+      "tailMinutes": null
+    },
+    {
+      "provider": "Twilio",
+      "name": "Intermittent Delays Loading Messaging Insights in US1",
+      "url": "https://stspg.io/9cjn5s26dn78",
+      "impact": "minor",
+      "startedAt": "2026-11-30T00:24:20.912-08:00",
+      "outageMinutes": 261,
+      "tailMinutes": 33
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Delays from Twilio to Orange Israel",
+      "url": "https://stspg.io/5y85d17dy57g",
+      "impact": "minor",
+      "startedAt": "2026-11-29T23:58:44.977-08:00",
+      "outageMinutes": 558,
+      "tailMinutes": 121
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "R2 elevated 500 errors",
+      "url": "https://www.cloudflarestatus.com/incidents/w4ln07q2sqx0",
+      "impact": "minor",
+      "startedAt": "2026-11-30T06:00:00.000Z",
+      "outageMinutes": 401,
+      "tailMinutes": null
+    },
     {
       "provider": "Twilio",
       "name": "SMS Delivery Delays from Twilio to Lycamobile France",
@@ -53,96 +143,6 @@
       "startedAt": "2026-11-28T09:15:19.000-08:00",
       "outageMinutes": 473,
       "tailMinutes": null
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Receipt Delays from Twilio to Safaricom Kenya",
-      "url": "https://stspg.io/c31gg6w2lqzz",
-      "impact": "minor",
-      "startedAt": "2026-11-28T07:08:32.072-08:00",
-      "outageMinutes": 897,
-      "tailMinutes": 420
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays from Twilio to MTN Ethiopia",
-      "url": "https://stspg.io/ynhyryz1z671",
-      "impact": "minor",
-      "startedAt": "2026-11-28T06:40:46.506-08:00",
-      "outageMinutes": 309,
-      "tailMinutes": 124
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Increased HTTP 5xx Errors in Bangkok, Thailand region",
-      "url": "https://www.cloudflarestatus.com/incidents/gi1o8ptw764t",
-      "impact": "minor",
-      "startedAt": "2026-11-28T14:33:43.305Z",
-      "outageMinutes": 33,
-      "tailMinutes": null
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Email Delivery Delays",
-      "url": "https://www.cloudflarestatus.com/incidents/27xnfvjy0n6j",
-      "impact": "critical",
-      "startedAt": "2026-11-28T07:21:21.338Z",
-      "outageMinutes": 122,
-      "tailMinutes": null
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Elevated Errors for Cloudflare Workers Subrequests",
-      "url": "https://www.cloudflarestatus.com/incidents/j7ihgms4mvhb",
-      "impact": "minor",
-      "startedAt": "2026-11-28T04:45:43.228Z",
-      "outageMinutes": 53,
-      "tailMinutes": 7
-    },
-    {
-      "provider": "Twilio",
-      "name": "Email Delivery Delays to Apple Private Relay Addresses",
-      "url": "https://stspg.io/t6wqb6v4410n",
-      "impact": "minor",
-      "startedAt": "2026-11-27T20:11:29.250-08:00",
-      "outageMinutes": 777,
-      "tailMinutes": null
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Status From Twilio Toll-Free to US/CA Carriers",
-      "url": "https://stspg.io/lpls35w8mbw6",
-      "impact": "minor",
-      "startedAt": "2026-11-27T19:53:11.886-08:00",
-      "outageMinutes": 166,
-      "tailMinutes": 92
-    },
-    {
-      "provider": "Twilio",
-      "name": "MMS Delivery Status From Twilio Long Code to US/CA Carriers",
-      "url": "https://stspg.io/z6kc8xc5l037",
-      "impact": "minor",
-      "startedAt": "2026-11-27T13:11:02.770-08:00",
-      "outageMinutes": 296,
-      "tailMinutes": 177
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Status From Twilio Short-Code to US/CA Carriers",
-      "url": "https://stspg.io/vmh0kp4xg1kq",
-      "impact": "minor",
-      "startedAt": "2026-11-27T11:11:34.000-08:00",
-      "outageMinutes": 579,
-      "tailMinutes": 394
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Status From Twilio Long-Codes to US/CA Carriers",
-      "url": "https://stspg.io/3wycnywz5m3h",
-      "impact": "minor",
-      "startedAt": "2026-11-27T10:30:05.000-08:00",
-      "outageMinutes": 603,
-      "tailMinutes": 396
     }
   ]
 }
