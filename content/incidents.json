@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T04:46:30.409Z",
+  "updatedAt": "2026-12-02T12:30:46.939Z",
   "days": 90,
   "sources": [
     "Google Cloud",
@@ -9,6 +9,123 @@
     "Twilio"
   ],
   "outages": [
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Delays from Twilio to Entel Peru",
+      "url": "https://stspg.io/vhz6gx03xrbk",
+      "impact": "minor",
+      "startedAt": "2026-12-01T23:51:46.806-08:00",
+      "outageMinutes": 167,
+      "tailMinutes": 70
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "Network Performance Issues in Istanbul, Turkey ",
+      "url": "https://www.cloudflarestatus.com/incidents/nebo0t3d5ylv",
+      "impact": "minor",
+      "startedAt": "2026-12-02T06:52:47.164Z",
+      "outageMinutes": 128,
+      "tailMinutes": 88
+    },
+    {
+      "provider": "Twilio",
+      "name": "Silent Network Authentication (SNA) Failure Increase on XL Axiata in Indonesia",
+      "url": "https://stspg.io/bssf3b591842",
+      "impact": "minor",
+      "startedAt": "2026-12-01T19:59:27.983-08:00",
+      "outageMinutes": 192,
+      "tailMinutes": 122
+    },
+    {
+      "provider": "Anthropic",
+      "name": "Delays in the arrival of purchased Claude credits",
+      "url": "https://stspg.io/k6j638b4nthq",
+      "impact": "minor",
+      "startedAt": "2026-12-02T03:56:57.037Z",
+      "outageMinutes": 73,
+      "tailMinutes": null
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "Elevated errors for R2 uploads in Eastern North America",
+      "url": "https://www.cloudflarestatus.com/incidents/0s1hpgsin7u8",
+      "impact": "major",
+      "startedAt": "2026-12-01T23:54:28.540Z",
+      "outageMinutes": 140,
+      "tailMinutes": 45
+    },
+    {
+      "provider": "GitHub",
+      "name": "Increased latency for GitHub notifications",
+      "url": "https://stspg.io/y5qt5d0rtsxh",
+      "impact": "major",
+      "startedAt": "2026-12-01T21:27:08.736Z",
+      "outageMinutes": 106,
+      "tailMinutes": null
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "Cloudflare Workers API Availabiity",
+      "url": "https://www.cloudflarestatus.com/incidents/24in41ymi5yy",
+      "impact": "minor",
+      "startedAt": "2026-12-01T20:20:01.712Z",
+      "outageMinutes": 9,
+      "tailMinutes": 3
+    },
+    {
+      "provider": "GitHub",
+      "name": "Intermittent Issues with Release Downloads",
+      "url": "https://stspg.io/f3bpwqxlk6tb",
+      "impact": "minor",
+      "startedAt": "2026-12-01T18:47:17.994Z",
+      "outageMinutes": 100,
+      "tailMinutes": 49
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "Network Performance Issues in Eastern North America",
+      "url": "https://www.cloudflarestatus.com/incidents/9dgc2jxsnhbv",
+      "impact": "minor",
+      "startedAt": "2026-12-01T17:03:23.795Z",
+      "outageMinutes": 53,
+      "tailMinutes": null
+    },
+    {
+      "provider": "GitHub",
+      "name": "Temporary degradation of Copilot Connectors (Preview)",
+      "url": "https://stspg.io/g5s9k33j80fq",
+      "impact": "minor",
+      "startedAt": "2026-12-01T16:18:02.285Z",
+      "outageMinutes": 41,
+      "tailMinutes": 3
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "Cloudflare Analytics API Increased Latency",
+      "url": "https://www.cloudflarestatus.com/incidents/9j0v2pfm08sk",
+      "impact": "minor",
+      "startedAt": "2026-12-01T13:52:54.777Z",
+      "outageMinutes": 11,
+      "tailMinutes": null
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "Cloudflare Dashboard and API errors",
+      "url": "https://www.cloudflarestatus.com/incidents/9lpxs06u3wc2",
+      "impact": "minor",
+      "startedAt": "2026-12-01T13:46:37.503Z",
+      "outageMinutes": 25,
+      "tailMinutes": 11
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Delays from Twilio to Claro Chile",
+      "url": "https://stspg.io/q8hqxwbv81fk",
+      "impact": "minor",
+      "startedAt": "2026-11-30T21:55:20.357-08:00",
+      "outageMinutes": 177,
+      "tailMinutes": 113
+    },
     {
       "provider": "Cloudflare",
       "name": "Network Performance Issues in Seoul, South Korea",
@@ -26,123 +143,6 @@
       "startedAt": "2026-11-30T23:31:16.510Z",
       "outageMinutes": 17,
       "tailMinutes": 2
-    },
-    {
-      "provider": "Twilio",
-      "name": "Verification Inquiry Creation Failures",
-      "url": "https://stspg.io/t4nrfy1m64ht",
-      "impact": "minor",
-      "startedAt": "2026-11-30T13:08:38.791-08:00",
-      "outageMinutes": 52,
-      "tailMinutes": 26
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Status From Twilio Toll-Free to US/CA Carriers",
-      "url": "https://stspg.io/v0xpv34hk838",
-      "impact": "minor",
-      "startedAt": "2026-11-30T10:12:01.709-08:00",
-      "outageMinutes": 617,
-      "tailMinutes": 475
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays from Twilio to 1&1 Germany",
-      "url": "https://stspg.io/kylzykk72g95",
-      "impact": "minor",
-      "startedAt": "2026-11-30T08:10:43.463-08:00",
-      "outageMinutes": 380,
-      "tailMinutes": 239
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "R2 elevated 500 errors",
-      "url": "https://www.cloudflarestatus.com/incidents/41yg9vcjbt2a",
-      "impact": "minor",
-      "startedAt": "2026-11-30T12:30:21.123Z",
-      "outageMinutes": 52,
-      "tailMinutes": 24
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Network Performance Issues in Paris, France",
-      "url": "https://www.cloudflarestatus.com/incidents/sq6rtkl7zldz",
-      "impact": "minor",
-      "startedAt": "2026-11-30T10:16:00.000Z",
-      "outageMinutes": 5,
-      "tailMinutes": null
-    },
-    {
-      "provider": "Twilio",
-      "name": "Intermittent Delays Loading Messaging Insights in US1",
-      "url": "https://stspg.io/9cjn5s26dn78",
-      "impact": "minor",
-      "startedAt": "2026-11-30T00:24:20.912-08:00",
-      "outageMinutes": 261,
-      "tailMinutes": 33
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays from Twilio to Orange Israel",
-      "url": "https://stspg.io/5y85d17dy57g",
-      "impact": "minor",
-      "startedAt": "2026-11-29T23:58:44.977-08:00",
-      "outageMinutes": 558,
-      "tailMinutes": 121
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "R2 elevated 500 errors",
-      "url": "https://www.cloudflarestatus.com/incidents/w4ln07q2sqx0",
-      "impact": "minor",
-      "startedAt": "2026-11-30T06:00:00.000Z",
-      "outageMinutes": 401,
-      "tailMinutes": null
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays from Twilio to Lycamobile France",
-      "url": "https://stspg.io/mbt8j419mlgl",
-      "impact": "minor",
-      "startedAt": "2026-11-29T00:15:14.141-08:00",
-      "outageMinutes": 122,
-      "tailMinutes": 6
-    },
-    {
-      "provider": "GitHub",
-      "name": "Incident with Actions",
-      "url": "https://stspg.io/16fzv2z31r0q",
-      "impact": "minor",
-      "startedAt": "2026-11-29T03:22:08.204Z",
-      "outageMinutes": 26,
-      "tailMinutes": 6
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Availability issues affecting Workers AI Deepgram models",
-      "url": "https://www.cloudflarestatus.com/incidents/l5uf6ck9jgpb",
-      "impact": "minor",
-      "startedAt": "2026-11-29T02:54:01.999Z",
-      "outageMinutes": 31,
-      "tailMinutes": 10
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Elevated error rates on subset of R2 requests",
-      "url": "https://www.cloudflarestatus.com/incidents/l6xx47tc04v3",
-      "impact": "minor",
-      "startedAt": "2026-11-28T22:23:57.940Z",
-      "outageMinutes": 44,
-      "tailMinutes": 30
-    },
-    {
-      "provider": "Twilio",
-      "name": "MMS Delivery Status From Twilio Short-Codes to US/CA Carriers",
-      "url": "https://stspg.io/t7ccw4n8px5w",
-      "impact": "minor",
-      "startedAt": "2026-11-28T09:15:19.000-08:00",
-      "outageMinutes": 473,
-      "tailMinutes": null
     }
   ]
 }
