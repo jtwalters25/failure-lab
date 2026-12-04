@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T16:40:29.888Z",
+  "updatedAt": "2026-12-04T22:02:04.951Z",
   "days": 90,
   "sources": [
     "Google Cloud",
@@ -10,139 +10,139 @@
   ],
   "outages": [
     {
-      "provider": "GitHub",
-      "name": "Disruption with some GitHub services",
-      "url": "https://stspg.io/44r0zc0cdyxh",
-      "impact": "critical",
-      "startedAt": "2026-12-03T11:29:40.624Z",
-      "outageMinutes": 28,
-      "tailMinutes": 2
+      "provider": "Cloudflare",
+      "name": "Network Performance Issues in Helsinki",
+      "url": "https://www.cloudflarestatus.com/incidents/2t8v134lo6g8",
+      "impact": "minor",
+      "startedAt": "2026-12-04T21:07:00.000Z",
+      "outageMinutes": 112,
+      "tailMinutes": null
     },
     {
       "provider": "Cloudflare",
-      "name": "Cloudflare Tunnel, Cloudflare One Appliance and Cloudflare One Client Registration Issues",
-      "url": "https://www.cloudflarestatus.com/incidents/wmdkamb5j18j",
+      "name": "Elevated R2 latency for North America region",
+      "url": "https://www.cloudflarestatus.com/incidents/9g6zesv79jq6",
       "impact": "minor",
-      "startedAt": "2026-12-03T11:12:01.506Z",
-      "outageMinutes": 76,
-      "tailMinutes": 60
+      "startedAt": "2026-12-04T15:36:29.188Z",
+      "outageMinutes": 258,
+      "tailMinutes": 39
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "Cloudflare Observability Dashboard / API",
+      "url": "https://www.cloudflarestatus.com/incidents/d8gph0w0uzdx",
+      "impact": "minor",
+      "startedAt": "2026-12-04T12:52:37.861Z",
+      "outageMinutes": 157,
+      "tailMinutes": null
     },
     {
       "provider": "Twilio",
-      "name": "SMS Delivery Failures from Twilio to A1 Austria",
-      "url": "https://stspg.io/wryc5tyxm74r",
+      "name": "Programmable Messaging API Errors and Latency",
+      "url": "https://stspg.io/dlt5sdzfkc4m",
       "impact": "minor",
-      "startedAt": "2026-12-03T00:09:47.914-08:00",
-      "outageMinutes": 230,
-      "tailMinutes": 139
+      "startedAt": "2026-12-04T03:51:19.434-08:00",
+      "outageMinutes": 19,
+      "tailMinutes": null
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "Network Performance Issues in Western North America",
+      "url": "https://www.cloudflarestatus.com/incidents/7a387ufsxmo3",
+      "impact": "minor",
+      "startedAt": "2026-12-04T10:30:00.000Z",
+      "outageMinutes": 15,
+      "tailMinutes": null
+    },
+    {
+      "provider": "Twilio",
+      "name": "Errors Loading Flex Insights",
+      "url": "https://stspg.io/pq6c22ql2hxl",
+      "impact": "minor",
+      "startedAt": "2026-12-04T01:12:12.382-08:00",
+      "outageMinutes": 61,
+      "tailMinutes": 30
+    },
+    {
+      "provider": "GitHub",
+      "name": "Incident with Actions",
+      "url": "https://stspg.io/ty2lj8g7ps5q",
+      "impact": "minor",
+      "startedAt": "2026-12-04T01:00:28.078Z",
+      "outageMinutes": 90,
+      "tailMinutes": 53
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "Issues with Sending Email on recent workers paid accounts",
+      "url": "https://www.cloudflarestatus.com/incidents/d9zakjmbx6h6",
+      "impact": "minor",
+      "startedAt": "2026-12-03T20:51:38.221Z",
+      "outageMinutes": 7,
+      "tailMinutes": null
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "Network Performance Issues in Dallas and Amsterdam",
+      "url": "https://www.cloudflarestatus.com/incidents/ocom6bohjq7l",
+      "impact": "minor",
+      "startedAt": "2026-12-03T18:25:29.023Z",
+      "outageMinutes": 451,
+      "tailMinutes": 322
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Delays from Twilio Alphanumeric Sender Type to Africell Angola",
+      "url": "https://stspg.io/q91gtmbf96rt",
+      "impact": "minor",
+      "startedAt": "2026-12-03T10:19:47.712-08:00",
+      "outageMinutes": 351,
+      "tailMinutes": 124
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Delays from Twilio to Lebara Germany",
+      "url": "https://stspg.io/8lzqflgz0vgm",
+      "impact": "minor",
+      "startedAt": "2026-12-03T10:14:48.726-08:00",
+      "outageMinutes": 1117,
+      "tailMinutes": 422
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Delays and Failures from Twilio to Lebara United Kingdom",
+      "url": "https://stspg.io/75v7w67ks461",
+      "impact": "minor",
+      "startedAt": "2026-12-03T08:55:14.719-08:00",
+      "outageMinutes": 1246,
+      "tailMinutes": 470
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in France",
+      "url": "https://stspg.io/ygwpgqbh92sw",
+      "impact": "minor",
+      "startedAt": "2026-12-03T08:01:27.231-08:00",
+      "outageMinutes": 691,
+      "tailMinutes": 118
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Delays from Twilio to Telefonica Colombia",
+      "url": "https://stspg.io/y4t028zdbpr4",
+      "impact": "minor",
+      "startedAt": "2026-12-03T06:34:48.819-08:00",
+      "outageMinutes": 188,
+      "tailMinutes": 122
     },
     {
       "provider": "Twilio",
       "name": "SMS Delivery Delays from Twilio to Tigo Guatemala",
-      "url": "https://stspg.io/5w95ylfjfpys",
+      "url": "https://stspg.io/cxc79lxyrz0s",
       "impact": "minor",
-      "startedAt": "2026-12-02T23:41:03.293-08:00",
-      "outageMinutes": 143,
-      "tailMinutes": 72
-    },
-    {
-      "provider": "GitHub",
-      "name": "Disruption with some GitHub services",
-      "url": "https://stspg.io/y9p49lzj0f3f",
-      "impact": "minor",
-      "startedAt": "2026-12-02T22:24:24.867Z",
-      "outageMinutes": 42,
-      "tailMinutes": null
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Viettel Vietnam",
-      "url": "https://stspg.io/fp7gy6dmzbck",
-      "impact": "minor",
-      "startedAt": "2026-12-02T11:02:45.794-08:00",
-      "outageMinutes": 172,
-      "tailMinutes": 117
-    },
-    {
-      "provider": "GitHub",
-      "name": "Incident with Webhooks and Actions",
-      "url": "https://stspg.io/1vhl5mtky7g3",
-      "impact": "critical",
-      "startedAt": "2026-12-02T16:26:01.671Z",
-      "outageMinutes": 265,
-      "tailMinutes": 99
-    },
-    {
-      "provider": "GitHub",
-      "name": "Disruption with some GitHub services",
-      "url": "https://stspg.io/pf9wn8kj0jh1",
-      "impact": "minor",
-      "startedAt": "2026-12-02T12:37:44.458Z",
-      "outageMinutes": 16,
-      "tailMinutes": 13
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Receipt Delays from Twilio Alphanumeric Sender Type to MTS Russia",
-      "url": "https://stspg.io/xzzcxt21qznq",
-      "impact": "minor",
-      "startedAt": "2026-12-02T02:18:31.292-08:00",
-      "outageMinutes": 878,
-      "tailMinutes": 133
-    },
-    {
-      "provider": "Twilio",
-      "name": "Silent Network Authentication (SNA) Failure Increase and Gateway API (Lookup API) Failure Increase on T-Mobile in United States",
-      "url": "https://stspg.io/55f9xwxswkt5",
-      "impact": "minor",
-      "startedAt": "2026-12-02T01:06:04.314-08:00",
-      "outageMinutes": 269,
-      "tailMinutes": 149
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays from Twilio to Entel Peru",
-      "url": "https://stspg.io/vhz6gx03xrbk",
-      "impact": "minor",
-      "startedAt": "2026-12-01T23:51:46.806-08:00",
-      "outageMinutes": 167,
-      "tailMinutes": 70
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Network Performance Issues in Istanbul, Turkey ",
-      "url": "https://www.cloudflarestatus.com/incidents/nebo0t3d5ylv",
-      "impact": "minor",
-      "startedAt": "2026-12-02T06:52:47.164Z",
-      "outageMinutes": 128,
-      "tailMinutes": 88
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays from Twilio to Claro Colombia",
-      "url": "https://stspg.io/wy365lhqj8y3",
-      "impact": "minor",
-      "startedAt": "2026-12-01T22:47:26.651-08:00",
-      "outageMinutes": 572,
-      "tailMinutes": 121
-    },
-    {
-      "provider": "Twilio",
-      "name": "Silent Network Authentication (SNA) Failure Increase on XL Axiata in Indonesia",
-      "url": "https://stspg.io/bssf3b591842",
-      "impact": "minor",
-      "startedAt": "2026-12-01T19:59:27.983-08:00",
-      "outageMinutes": 192,
-      "tailMinutes": 122
-    },
-    {
-      "provider": "Anthropic",
-      "name": "Delays in the arrival of purchased Claude credits",
-      "url": "https://stspg.io/k6j638b4nthq",
-      "impact": "minor",
-      "startedAt": "2026-12-02T03:56:57.037Z",
-      "outageMinutes": 73,
-      "tailMinutes": null
+      "startedAt": "2026-12-03T05:41:46.019-08:00",
+      "outageMinutes": 725,
+      "tailMinutes": 363
     }
   ]
 }
