@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T21:55:50.936Z",
+  "updatedAt": "2026-12-06T21:55:36.548Z",
   "days": 90,
   "sources": [
     "Google Cloud",
@@ -9,6 +9,33 @@
     "Twilio"
   ],
   "outages": [
+    {
+      "provider": "Cloudflare",
+      "name": "Elevated R2 errors in Tel Aviv region",
+      "url": "https://www.cloudflarestatus.com/incidents/o8s8o1hjhjmi",
+      "impact": "minor",
+      "startedAt": "2026-12-06T19:09:01.874Z",
+      "outageMinutes": 16,
+      "tailMinutes": 5
+    },
+    {
+      "provider": "Twilio",
+      "name": "Issue Preventing Account-Related Emails",
+      "url": "https://stspg.io/wjy8zzlkhn04",
+      "impact": "minor",
+      "startedAt": "2026-12-05T22:14:04.000-08:00",
+      "outageMinutes": 97,
+      "tailMinutes": null
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "Elevated R2 errors for buckets in Western North America",
+      "url": "https://www.cloudflarestatus.com/incidents/nkg8k3b47m44",
+      "impact": "minor",
+      "startedAt": "2026-12-05T21:28:34.669Z",
+      "outageMinutes": 45,
+      "tailMinutes": null
+    },
     {
       "provider": "Cloudflare",
       "name": "Elevated R2 error rates in Dar es Salaam",
@@ -35,6 +62,15 @@
       "startedAt": "2026-12-05T05:24:51.169-08:00",
       "outageMinutes": 208,
       "tailMinutes": 123
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Failures from Twilio to Telefonica Peru",
+      "url": "https://stspg.io/w9hw7qv8zs8r",
+      "impact": "minor",
+      "startedAt": "2026-12-04T19:51:41.477-08:00",
+      "outageMinutes": 1137,
+      "tailMinutes": 747
     },
     {
       "provider": "Twilio",
@@ -107,42 +143,6 @@
       "startedAt": "2026-12-04T12:52:37.861Z",
       "outageMinutes": 157,
       "tailMinutes": null
-    },
-    {
-      "provider": "Twilio",
-      "name": "Programmable Messaging API Errors and Latency",
-      "url": "https://stspg.io/dlt5sdzfkc4m",
-      "impact": "minor",
-      "startedAt": "2026-12-04T03:51:19.434-08:00",
-      "outageMinutes": 19,
-      "tailMinutes": null
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays from Twilio to Lebara France",
-      "url": "https://stspg.io/3xfd1mpn58h1",
-      "impact": "minor",
-      "startedAt": "2026-12-04T02:42:30.476-08:00",
-      "outageMinutes": 788,
-      "tailMinutes": 123
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Network Performance Issues in Western North America",
-      "url": "https://www.cloudflarestatus.com/incidents/7a387ufsxmo3",
-      "impact": "minor",
-      "startedAt": "2026-12-04T10:30:00.000Z",
-      "outageMinutes": 15,
-      "tailMinutes": null
-    },
-    {
-      "provider": "Twilio",
-      "name": "Errors Loading Flex Insights",
-      "url": "https://stspg.io/pq6c22ql2hxl",
-      "impact": "minor",
-      "startedAt": "2026-12-04T01:12:12.382-08:00",
-      "outageMinutes": 61,
-      "tailMinutes": 30
     }
   ]
 }
