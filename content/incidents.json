@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T21:55:36.548Z",
+  "updatedAt": "2026-12-08T03:36:52.054Z",
   "days": 90,
   "sources": [
     "Google Cloud",
@@ -9,6 +9,78 @@
     "Twilio"
   ],
   "outages": [
+    {
+      "provider": "Cloudflare",
+      "name": "Stream Subscription Update Issue",
+      "url": "https://www.cloudflarestatus.com/incidents/bo4qdywxb4v1",
+      "impact": "minor",
+      "startedAt": "2026-12-07T20:20:41.362Z",
+      "outageMinutes": 40,
+      "tailMinutes": null
+    },
+    {
+      "provider": "GitHub",
+      "name": "Disruption with GitHub Actions",
+      "url": "https://stspg.io/cnznxb68y8n8",
+      "impact": "critical",
+      "startedAt": "2026-12-07T19:29:21.272Z",
+      "outageMinutes": 40,
+      "tailMinutes": 13
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "Degraded R2 download performance in Western North America",
+      "url": "https://www.cloudflarestatus.com/incidents/wwzyc199f9ae",
+      "impact": "minor",
+      "startedAt": "2026-12-07T18:20:38.285Z",
+      "outageMinutes": 28,
+      "tailMinutes": 6
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "Cloudflare Network Interconnect Performance Issues",
+      "url": "https://www.cloudflarestatus.com/incidents/sx0zydi694sa",
+      "impact": "minor",
+      "startedAt": "2026-12-07T16:12:55.371Z",
+      "outageMinutes": 113,
+      "tailMinutes": 12
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Delays from Twilio to BSNL India",
+      "url": "https://stspg.io/qdwkwhd02lw4",
+      "impact": "minor",
+      "startedAt": "2026-12-07T04:12:07.072-08:00",
+      "outageMinutes": 246,
+      "tailMinutes": 125
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Delays from Twilio to Airtel Nigeria",
+      "url": "https://stspg.io/nw3dgnssxp1j",
+      "impact": "minor",
+      "startedAt": "2026-12-07T03:42:22.428-08:00",
+      "outageMinutes": 359,
+      "tailMinutes": 133
+    },
+    {
+      "provider": "Anthropic",
+      "name": "Elevated errors for multiple models",
+      "url": "https://stspg.io/cqvbn61lxbwh",
+      "impact": "critical",
+      "startedAt": "2026-12-07T07:30:15.938Z",
+      "outageMinutes": 51,
+      "tailMinutes": null
+    },
+    {
+      "provider": "Twilio",
+      "name": "Voice Call Failures and Post Dial Delay from a Subset of Twilio Phone Numbers to T-Mobile United States",
+      "url": "https://stspg.io/9zcnpyrkjgdq",
+      "impact": "minor",
+      "startedAt": "2026-12-06T23:22:30.978-08:00",
+      "outageMinutes": 533,
+      "tailMinutes": 163
+    },
     {
       "provider": "Cloudflare",
       "name": "Elevated R2 errors in Tel Aviv region",
@@ -71,78 +143,6 @@
       "startedAt": "2026-12-04T19:51:41.477-08:00",
       "outageMinutes": 1137,
       "tailMinutes": 747
-    },
-    {
-      "provider": "Twilio",
-      "name": "Voice API Errors Modifying Calls",
-      "url": "https://stspg.io/97xhbf0s3vyf",
-      "impact": "minor",
-      "startedAt": "2026-12-04T15:10:05.910-08:00",
-      "outageMinutes": 89,
-      "tailMinutes": 62
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Workers for Platforms deploy errors in Wrangler",
-      "url": "https://www.cloudflarestatus.com/incidents/8xps7rlanp4j",
-      "impact": "minor",
-      "startedAt": "2026-12-04T22:39:46.602Z",
-      "outageMinutes": 60,
-      "tailMinutes": 6
-    },
-    {
-      "provider": "Twilio",
-      "name": "Voice Call Failures between a Subset of Twilio Phone Numbers and Multiple Networks in Romania",
-      "url": "https://stspg.io/zc4pqvvgk91v",
-      "impact": "minor",
-      "startedAt": "2026-12-04T13:57:28.047-08:00",
-      "outageMinutes": 252,
-      "tailMinutes": 133
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Network Performance Issues in Helsinki",
-      "url": "https://www.cloudflarestatus.com/incidents/2t8v134lo6g8",
-      "impact": "minor",
-      "startedAt": "2026-12-04T21:07:00.000Z",
-      "outageMinutes": 112,
-      "tailMinutes": null
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Failures from a Subset of Twilio Long Codes to Telekom Germany",
-      "url": "https://stspg.io/0gqfwlwxl9bx",
-      "impact": "minor",
-      "startedAt": "2026-12-04T07:57:27.169-08:00",
-      "outageMinutes": 423,
-      "tailMinutes": 350
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Elevated R2 latency for North America region",
-      "url": "https://www.cloudflarestatus.com/incidents/9g6zesv79jq6",
-      "impact": "minor",
-      "startedAt": "2026-12-04T15:36:29.188Z",
-      "outageMinutes": 258,
-      "tailMinutes": 39
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Failures from Twilio to Telefonica Peru",
-      "url": "https://stspg.io/32l2pd73fvbx",
-      "impact": "minor",
-      "startedAt": "2026-12-04T06:30:40.459-08:00",
-      "outageMinutes": 453,
-      "tailMinutes": 136
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Cloudflare Observability Dashboard / API",
-      "url": "https://www.cloudflarestatus.com/incidents/d8gph0w0uzdx",
-      "impact": "minor",
-      "startedAt": "2026-12-04T12:52:37.861Z",
-      "outageMinutes": 157,
-      "tailMinutes": null
     }
   ]
 }
