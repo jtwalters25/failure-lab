@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:10:29.822Z",
+  "updatedAt": "2026-12-12T07:06:44.440Z",
   "days": 90,
   "sources": [
     "Google Cloud",
@@ -9,6 +9,15 @@
     "Twilio"
   ],
   "outages": [
+    {
+      "provider": "Cloudflare",
+      "name": "Elevated R2 error rates in Eastern North America region",
+      "url": "https://www.cloudflarestatus.com/incidents/j1mkfnyzehvm",
+      "impact": "minor",
+      "startedAt": "2026-12-11T16:15:03.308Z",
+      "outageMinutes": 15,
+      "tailMinutes": 7
+    },
     {
       "provider": "Twilio",
       "name": "SMS Delivery Delays from a Subset of Twilio Short Codes and Toll-Free Numbers to Rogers Wireless Canada",
@@ -134,15 +143,6 @@
       "startedAt": "2026-12-09T21:13:19.267Z",
       "outageMinutes": 16,
       "tailMinutes": 7
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Consumer WARP Errors",
-      "url": "https://www.cloudflarestatus.com/incidents/rrefzjyk20ah",
-      "impact": "minor",
-      "startedAt": "2026-12-09T21:06:25.568Z",
-      "outageMinutes": 9,
-      "tailMinutes": null
     }
   ]
 }
