@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T07:06:44.440Z",
+  "updatedAt": "2026-12-13T05:39:20.257Z",
   "days": 90,
   "sources": [
     "Google Cloud",
@@ -9,6 +9,33 @@
     "Twilio"
   ],
   "outages": [
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Delays and Failures From a Subset of Twilio Short Codes to Multiple Networks in India",
+      "url": "https://stspg.io/2wycn328r2dw",
+      "impact": "minor",
+      "startedAt": "2026-12-11T21:40:44.322-08:00",
+      "outageMinutes": 932,
+      "tailMinutes": 267
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Delays from Twilio to Avea Turkey",
+      "url": "https://stspg.io/94kcsk4ylxpj",
+      "impact": "minor",
+      "startedAt": "2026-12-11T18:05:09.018-08:00",
+      "outageMinutes": 536,
+      "tailMinutes": 130
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender IDs and Long Codes to Orange Israel",
+      "url": "https://stspg.io/w4rjn5dkzy70",
+      "impact": "minor",
+      "startedAt": "2026-12-11T15:01:08.948-08:00",
+      "outageMinutes": 1426,
+      "tailMinutes": 680
+    },
     {
       "provider": "Cloudflare",
       "name": "Elevated R2 error rates in Eastern North America region",
@@ -116,33 +143,6 @@
       "startedAt": "2026-12-09T23:24:47.783-08:00",
       "outageMinutes": 367,
       "tailMinutes": 176
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays from Twilio to Vodafone Ghana",
-      "url": "https://stspg.io/nfslph22y1b4",
-      "impact": "minor",
-      "startedAt": "2026-12-09T23:22:02.766-08:00",
-      "outageMinutes": 435,
-      "tailMinutes": 139
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender Type to UCom Armenia",
-      "url": "https://stspg.io/2z6mq6d5s8g5",
-      "impact": "minor",
-      "startedAt": "2026-12-09T22:24:09.245-08:00",
-      "outageMinutes": 422,
-      "tailMinutes": null
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Increased errors with Cloudflare Workers and Pages Uploads",
-      "url": "https://www.cloudflarestatus.com/incidents/snoxwzsrkfqo",
-      "impact": "minor",
-      "startedAt": "2026-12-09T21:13:19.267Z",
-      "outageMinutes": 16,
-      "tailMinutes": 7
     }
   ]
 }
