@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T05:39:20.257Z",
+  "updatedAt": "2026-12-14T05:08:38.372Z",
   "days": 90,
   "sources": [
     "Google Cloud",
@@ -9,6 +9,51 @@
     "Twilio"
   ],
   "outages": [
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Delays from Twilio to CleverENABLE Netherlands",
+      "url": "https://stspg.io/8tclvh3ky5rg",
+      "impact": "minor",
+      "startedAt": "2026-12-13T16:26:10.120-08:00",
+      "outageMinutes": 16,
+      "tailMinutes": 0
+    },
+    {
+      "provider": "Twilio",
+      "name": "Voice Call Failures From Twilio Phone Numbers to Bulgaria",
+      "url": "https://stspg.io/frgcyn6n9tww",
+      "impact": "minor",
+      "startedAt": "2026-12-13T11:31:41.941-08:00",
+      "outageMinutes": 337,
+      "tailMinutes": 124
+    },
+    {
+      "provider": "GitHub",
+      "name": "Incident with Webhooks",
+      "url": "https://stspg.io/33nzwkgs8tkx",
+      "impact": "minor",
+      "startedAt": "2026-12-13T19:13:26.110Z",
+      "outageMinutes": 107,
+      "tailMinutes": 90
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Delays from Twilio to Cellcom Israel",
+      "url": "https://stspg.io/k1hmnkprbzl0",
+      "impact": "minor",
+      "startedAt": "2026-12-13T11:10:51.435-08:00",
+      "outageMinutes": 565,
+      "tailMinutes": 277
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "Network Performance Issues in Paris, France",
+      "url": "https://www.cloudflarestatus.com/incidents/21nr44vfl9we",
+      "impact": "minor",
+      "startedAt": "2026-12-13T10:56:00.000Z",
+      "outageMinutes": 4,
+      "tailMinutes": null
+    },
     {
       "provider": "Twilio",
       "name": "SMS Delivery Delays and Failures From a Subset of Twilio Short Codes to Multiple Networks in India",
@@ -35,6 +80,15 @@
       "startedAt": "2026-12-11T15:01:08.948-08:00",
       "outageMinutes": 1426,
       "tailMinutes": 680
+    },
+    {
+      "provider": "Twilio",
+      "name": "Voice Call Failures from Twilio Phone Numbers to Telenor Bulgaria",
+      "url": "https://stspg.io/ft960bmqwg8g",
+      "impact": "minor",
+      "startedAt": "2026-12-11T12:17:08.774-08:00",
+      "outageMinutes": 2670,
+      "tailMinutes": 1176
     },
     {
       "provider": "Cloudflare",
@@ -89,60 +143,6 @@
       "startedAt": "2026-12-10T18:01:50.831Z",
       "outageMinutes": 59,
       "tailMinutes": 0
-    },
-    {
-      "provider": "GitHub",
-      "name": "Disruption with some GitHub services",
-      "url": "https://stspg.io/63dlnl09zxzw",
-      "impact": "critical",
-      "startedAt": "2026-12-10T17:16:56.528Z",
-      "outageMinutes": 16,
-      "tailMinutes": 4
-    },
-    {
-      "provider": "Twilio",
-      "name": "Portability Check Errors for US Port-in Numbers",
-      "url": "https://stspg.io/7swhy388dnhm",
-      "impact": "minor",
-      "startedAt": "2026-12-10T07:24:59.579-08:00",
-      "outageMinutes": 97,
-      "tailMinutes": 67
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Increased HTTP Errors in a few locations in the Middle East and Africa",
-      "url": "https://www.cloudflarestatus.com/incidents/fcxza02y1yhq",
-      "impact": "minor",
-      "startedAt": "2026-12-10T14:57:27.599Z",
-      "outageMinutes": 609,
-      "tailMinutes": 197
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "SSL Certificate Provisioning Delays",
-      "url": "https://www.cloudflarestatus.com/incidents/xgmf2gi54roi",
-      "impact": "minor",
-      "startedAt": "2026-12-10T11:53:04.236Z",
-      "outageMinutes": 281,
-      "tailMinutes": null
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays from Twilio to Shelcomm United States",
-      "url": "https://stspg.io/m8c3k4bgw8wg",
-      "impact": "minor",
-      "startedAt": "2026-12-10T00:03:43.808-08:00",
-      "outageMinutes": 192,
-      "tailMinutes": 72
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Receipt Delays from Twilio to Lycamobile United Kingdom",
-      "url": "https://stspg.io/lt3cqspz53w4",
-      "impact": "minor",
-      "startedAt": "2026-12-09T23:24:47.783-08:00",
-      "outageMinutes": 367,
-      "tailMinutes": 176
     }
   ]
 }
