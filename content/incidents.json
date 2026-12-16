@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:31:12.059Z",
+  "updatedAt": "2026-12-16T07:00:26.163Z",
   "days": 90,
   "sources": [
     "Google Cloud",
@@ -9,6 +9,24 @@
     "Twilio"
   ],
   "outages": [
+    {
+      "provider": "Cloudflare",
+      "name": "Cloudflare Workers API Error",
+      "url": "https://www.cloudflarestatus.com/incidents/opouehn312z5",
+      "impact": "minor",
+      "startedAt": "2026-12-15T18:34:23.270Z",
+      "outageMinutes": 13,
+      "tailMinutes": 6
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "AI Gateway Meta models returning 503 errors",
+      "url": "https://www.cloudflarestatus.com/incidents/v7x1svm4k0n6",
+      "impact": "minor",
+      "startedAt": "2026-12-15T16:23:22.215Z",
+      "outageMinutes": 419,
+      "tailMinutes": null
+    },
     {
       "provider": "Twilio",
       "name": "SMS Delivery Delays from Twilio to Claro Chile",
@@ -29,12 +47,30 @@
     },
     {
       "provider": "Twilio",
+      "name": "SMS Delivery Delays from Twilio to Telenor Pakistan",
+      "url": "https://stspg.io/nnrj218g51zj",
+      "impact": "minor",
+      "startedAt": "2026-12-14T19:07:45.030-08:00",
+      "outageMinutes": 1109,
+      "tailMinutes": 209
+    },
+    {
+      "provider": "Twilio",
       "name": "SMS Delivery Delays from Twilio to Avea Turkey",
       "url": "https://stspg.io/8wvrcsj1jy09",
       "impact": "minor",
       "startedAt": "2026-12-14T16:52:03.186-08:00",
       "outageMinutes": 327,
       "tailMinutes": 68
+    },
+    {
+      "provider": "Twilio",
+      "name": "MMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in United States",
+      "url": "https://stspg.io/h98bx5mqnszz",
+      "impact": "minor",
+      "startedAt": "2026-12-14T11:55:48.835-08:00",
+      "outageMinutes": 1513,
+      "tailMinutes": 121
     },
     {
       "provider": "Twilio",
@@ -107,42 +143,6 @@
       "startedAt": "2026-12-13T11:31:41.941-08:00",
       "outageMinutes": 337,
       "tailMinutes": 124
-    },
-    {
-      "provider": "GitHub",
-      "name": "Incident with Webhooks",
-      "url": "https://stspg.io/33nzwkgs8tkx",
-      "impact": "minor",
-      "startedAt": "2026-12-13T19:13:26.110Z",
-      "outageMinutes": 107,
-      "tailMinutes": 90
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays from Twilio to Cellcom Israel",
-      "url": "https://stspg.io/k1hmnkprbzl0",
-      "impact": "minor",
-      "startedAt": "2026-12-13T11:10:51.435-08:00",
-      "outageMinutes": 565,
-      "tailMinutes": 277
-    },
-    {
-      "provider": "Twilio",
-      "name": "Voice Call Failures From Network Subscriber to a Subset of Twilio Israel Phone Numbers",
-      "url": "https://stspg.io/f04wm0qrtx3n",
-      "impact": "minor",
-      "startedAt": "2026-12-13T09:30:52.348-08:00",
-      "outageMinutes": 1817,
-      "tailMinutes": 671
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Network Performance Issues in Paris, France",
-      "url": "https://www.cloudflarestatus.com/incidents/21nr44vfl9we",
-      "impact": "minor",
-      "startedAt": "2026-12-13T10:56:00.000Z",
-      "outageMinutes": 4,
-      "tailMinutes": null
     }
   ]
 }
