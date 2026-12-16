@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:00:26.163Z",
+  "updatedAt": "2026-12-16T22:13:59.995Z",
   "days": 90,
   "sources": [
     "Google Cloud",
@@ -9,6 +9,51 @@
     "Twilio"
   ],
   "outages": [
+    {
+      "provider": "GitHub",
+      "name": "Disruption with some GitHub services due to Docker outage",
+      "url": "https://stspg.io/hg6l0hwynzn8",
+      "impact": "minor",
+      "startedAt": "2026-12-16T21:05:45.246Z",
+      "outageMinutes": 43,
+      "tailMinutes": 7
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "Elevated write errors for R2 Object Storage",
+      "url": "https://www.cloudflarestatus.com/incidents/p99730j8ttvg",
+      "impact": "minor",
+      "startedAt": "2026-12-16T18:10:34.483Z",
+      "outageMinutes": 95,
+      "tailMinutes": 95
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "Magic Transit packet loss in São Paulo",
+      "url": "https://www.cloudflarestatus.com/incidents/228mnyxy3xlo",
+      "impact": "minor",
+      "startedAt": "2026-12-16T16:20:39.338Z",
+      "outageMinutes": 112,
+      "tailMinutes": 81
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "R2 performance issues in Chicago, Illinois",
+      "url": "https://www.cloudflarestatus.com/incidents/6owxhywx68cl",
+      "impact": "minor",
+      "startedAt": "2026-12-16T08:09:20.991Z",
+      "outageMinutes": 80,
+      "tailMinutes": null
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Delays from a Subset of Twilio Phone Numbers to Brisanet Brazil",
+      "url": "https://stspg.io/zcy1880828x3",
+      "impact": "minor",
+      "startedAt": "2026-12-15T15:38:33.842-08:00",
+      "outageMinutes": 877,
+      "tailMinutes": 686
+    },
     {
       "provider": "Cloudflare",
       "name": "Cloudflare Workers API Error",
@@ -65,6 +110,15 @@
     },
     {
       "provider": "Twilio",
+      "name": "Email Event Webhook Delays and Expirations",
+      "url": "https://stspg.io/d000jmrv6mqf",
+      "impact": "minor",
+      "startedAt": "2026-12-14T14:26:27.706-08:00",
+      "outageMinutes": 2021,
+      "tailMinutes": 80
+    },
+    {
+      "provider": "Twilio",
       "name": "MMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in United States",
       "url": "https://stspg.io/h98bx5mqnszz",
       "impact": "minor",
@@ -89,60 +143,6 @@
       "startedAt": "2026-12-14T07:55:16.002-08:00",
       "outageMinutes": 383,
       "tailMinutes": 6
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays from Twilio to GrameenPhone Bangladesh",
-      "url": "https://stspg.io/v15xmlmvsq2z",
-      "impact": "minor",
-      "startedAt": "2026-12-14T01:48:47.164-08:00",
-      "outageMinutes": 600,
-      "tailMinutes": 172
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Network Performance Issues in Luoyang Beijiao, China",
-      "url": "https://www.cloudflarestatus.com/incidents/7ylz2503s1lg",
-      "impact": "minor",
-      "startedAt": "2026-12-14T08:15:41.577Z",
-      "outageMinutes": 35,
-      "tailMinutes": 14
-    },
-    {
-      "provider": "Twilio",
-      "name": "WhatsApp Business API Message Delays",
-      "url": "https://stspg.io/2kr4md2yn1vs",
-      "impact": "minor",
-      "startedAt": "2026-12-13T20:33:22.646-08:00",
-      "outageMinutes": 164,
-      "tailMinutes": 40
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays from Twilio to CleverENABLE Netherlands",
-      "url": "https://stspg.io/8tclvh3ky5rg",
-      "impact": "minor",
-      "startedAt": "2026-12-13T16:26:10.120-08:00",
-      "outageMinutes": 16,
-      "tailMinutes": 0
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays from Twilio to Multiple Networks in Netherlands",
-      "url": "https://stspg.io/yjzvvpy9fjfb",
-      "impact": "minor",
-      "startedAt": "2026-12-13T15:57:20.919-08:00",
-      "outageMinutes": 810,
-      "tailMinutes": 362
-    },
-    {
-      "provider": "Twilio",
-      "name": "Voice Call Failures From Twilio Phone Numbers to Bulgaria",
-      "url": "https://stspg.io/frgcyn6n9tww",
-      "impact": "minor",
-      "startedAt": "2026-12-13T11:31:41.941-08:00",
-      "outageMinutes": 337,
-      "tailMinutes": 124
     }
   ]
 }
