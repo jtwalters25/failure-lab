@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:13:59.995Z",
+  "updatedAt": "2026-12-17T19:06:04.777Z",
   "days": 90,
   "sources": [
     "Google Cloud",
@@ -9,6 +9,33 @@
     "Twilio"
   ],
   "outages": [
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia",
+      "url": "https://stspg.io/mtdgzr8xq0pj",
+      "impact": "minor",
+      "startedAt": "2026-12-17T02:15:57.272-08:00",
+      "outageMinutes": 346,
+      "tailMinutes": 121
+    },
+    {
+      "provider": "Twilio",
+      "name": "MMS Delivery Delays from Twilio Short Codes to AT&T United States",
+      "url": "https://stspg.io/fb2xhkyzfhsx",
+      "impact": "minor",
+      "startedAt": "2026-12-17T00:13:53.378-08:00",
+      "outageMinutes": 258,
+      "tailMinutes": 166
+    },
+    {
+      "provider": "Twilio",
+      "name": "Comms API Delivery Event Issues",
+      "url": "https://stspg.io/lc32fgrtj625",
+      "impact": "minor",
+      "startedAt": "2026-12-16T18:40:07.161-08:00",
+      "outageMinutes": 48,
+      "tailMinutes": null
+    },
     {
       "provider": "GitHub",
       "name": "Disruption with some GitHub services due to Docker outage",
@@ -55,6 +82,15 @@
       "tailMinutes": 686
     },
     {
+      "provider": "Twilio",
+      "name": "Voice Call Post Dial Delay from a Subset of Twilio Phone Numbers to Mexico",
+      "url": "https://stspg.io/jtf1q03fjf6t",
+      "impact": "minor",
+      "startedAt": "2026-12-15T13:58:13.866-08:00",
+      "outageMinutes": 1966,
+      "tailMinutes": 543
+    },
+    {
       "provider": "Cloudflare",
       "name": "Cloudflare Workers API Error",
       "url": "https://www.cloudflarestatus.com/incidents/opouehn312z5",
@@ -62,6 +98,15 @@
       "startedAt": "2026-12-15T18:34:23.270Z",
       "outageMinutes": 13,
       "tailMinutes": 6
+    },
+    {
+      "provider": "Twilio",
+      "name": "Voice Call Audio Quality Degradation From Portugal to a Subset of Twilio Phone Numbers",
+      "url": "https://stspg.io/p4l802tp50rk",
+      "impact": "minor",
+      "startedAt": "2026-12-15T09:03:11.970-08:00",
+      "outageMinutes": 2773,
+      "tailMinutes": 2609
     },
     {
       "provider": "Cloudflare",
@@ -98,51 +143,6 @@
       "startedAt": "2026-12-14T19:07:45.030-08:00",
       "outageMinutes": 1109,
       "tailMinutes": 209
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays from Twilio to Avea Turkey",
-      "url": "https://stspg.io/8wvrcsj1jy09",
-      "impact": "minor",
-      "startedAt": "2026-12-14T16:52:03.186-08:00",
-      "outageMinutes": 327,
-      "tailMinutes": 68
-    },
-    {
-      "provider": "Twilio",
-      "name": "Email Event Webhook Delays and Expirations",
-      "url": "https://stspg.io/d000jmrv6mqf",
-      "impact": "minor",
-      "startedAt": "2026-12-14T14:26:27.706-08:00",
-      "outageMinutes": 2021,
-      "tailMinutes": 80
-    },
-    {
-      "provider": "Twilio",
-      "name": "MMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in United States",
-      "url": "https://stspg.io/h98bx5mqnszz",
-      "impact": "minor",
-      "startedAt": "2026-12-14T11:55:48.835-08:00",
-      "outageMinutes": 1513,
-      "tailMinutes": 121
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays from Twilio to Orange Burkina Faso",
-      "url": "https://stspg.io/nl3ksxd3t7zn",
-      "impact": "minor",
-      "startedAt": "2026-12-14T09:00:58.533-08:00",
-      "outageMinutes": 456,
-      "tailMinutes": 117
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Failures from Twilio to Crnogorski Telekom Montenegro",
-      "url": "https://stspg.io/3s1tp7g4vbjc",
-      "impact": "minor",
-      "startedAt": "2026-12-14T07:55:16.002-08:00",
-      "outageMinutes": 383,
-      "tailMinutes": 6
     }
   ]
 }
