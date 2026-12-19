@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:59:17.418Z",
+  "updatedAt": "2026-12-19T18:32:02.161Z",
   "days": 90,
   "sources": [
     "Google Cloud",
@@ -9,6 +9,42 @@
     "Twilio"
   ],
   "outages": [
+    {
+      "provider": "Cloudflare",
+      "name": "PagerDuty Alert Delivery Delays",
+      "url": "https://www.cloudflarestatus.com/incidents/t5adk43k0vij",
+      "impact": "minor",
+      "startedAt": "2026-12-19T14:46:32.464Z",
+      "outageMinutes": 62,
+      "tailMinutes": null
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
+      "url": "https://stspg.io/ptnjcr3jkzml",
+      "impact": "minor",
+      "startedAt": "2026-12-18T22:42:19.545-08:00",
+      "outageMinutes": 597,
+      "tailMinutes": 115
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
+      "url": "https://stspg.io/5lmhy3mscgr3",
+      "impact": "minor",
+      "startedAt": "2026-12-18T21:39:49.047-08:00",
+      "outageMinutes": 491,
+      "tailMinutes": 93
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Delays from Twilio to Freedom Canada",
+      "url": "https://stspg.io/85xf77pxm995",
+      "impact": "minor",
+      "startedAt": "2026-12-18T20:53:57.776-08:00",
+      "outageMinutes": 53,
+      "tailMinutes": 47
+    },
     {
       "provider": "Anthropic",
       "name": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
@@ -107,42 +143,6 @@
       "startedAt": "2026-12-17T00:13:53.378-08:00",
       "outageMinutes": 258,
       "tailMinutes": 166
-    },
-    {
-      "provider": "Twilio",
-      "name": "Comms API Delivery Event Issues",
-      "url": "https://stspg.io/lc32fgrtj625",
-      "impact": "minor",
-      "startedAt": "2026-12-16T18:40:07.161-08:00",
-      "outageMinutes": 48,
-      "tailMinutes": null
-    },
-    {
-      "provider": "GitHub",
-      "name": "Disruption with some GitHub services due to Docker outage",
-      "url": "https://stspg.io/hg6l0hwynzn8",
-      "impact": "minor",
-      "startedAt": "2026-12-16T21:05:45.246Z",
-      "outageMinutes": 43,
-      "tailMinutes": 7
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Elevated write errors for R2 Object Storage",
-      "url": "https://www.cloudflarestatus.com/incidents/p99730j8ttvg",
-      "impact": "minor",
-      "startedAt": "2026-12-16T18:10:34.483Z",
-      "outageMinutes": 95,
-      "tailMinutes": 95
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Magic Transit packet loss in São Paulo",
-      "url": "https://www.cloudflarestatus.com/incidents/228mnyxy3xlo",
-      "impact": "minor",
-      "startedAt": "2026-12-16T16:20:39.338Z",
-      "outageMinutes": 112,
-      "tailMinutes": 81
     }
   ]
 }
