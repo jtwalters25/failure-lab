@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:32:02.161Z",
+  "updatedAt": "2026-12-20T18:32:54.353Z",
   "days": 90,
   "sources": [
     "Google Cloud",
@@ -9,6 +9,15 @@
     "Twilio"
   ],
   "outages": [
+    {
+      "provider": "Cloudflare",
+      "name": "Network Performance Issues in São Paulo, Brazil",
+      "url": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c",
+      "impact": "minor",
+      "startedAt": "2026-12-19T19:35:20.033Z",
+      "outageMinutes": 1218,
+      "tailMinutes": 497
+    },
     {
       "provider": "Cloudflare",
       "name": "PagerDuty Alert Delivery Delays",
@@ -134,15 +143,6 @@
       "startedAt": "2026-12-17T02:15:57.272-08:00",
       "outageMinutes": 346,
       "tailMinutes": 121
-    },
-    {
-      "provider": "Twilio",
-      "name": "MMS Delivery Delays from Twilio Short Codes to AT&T United States",
-      "url": "https://stspg.io/fb2xhkyzfhsx",
-      "impact": "minor",
-      "startedAt": "2026-12-17T00:13:53.378-08:00",
-      "outageMinutes": 258,
-      "tailMinutes": 166
     }
   ]
 }
