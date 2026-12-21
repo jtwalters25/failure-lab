@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:32:54.353Z",
+  "updatedAt": "2026-12-21T22:07:17.800Z",
   "days": 90,
   "sources": [
     "Google Cloud",
@@ -11,12 +11,75 @@
   "outages": [
     {
       "provider": "Cloudflare",
+      "name": "Increased HTTP Errors in Amsterdam",
+      "url": "https://www.cloudflarestatus.com/incidents/afbqfnpw4xve",
+      "impact": "minor",
+      "startedAt": "2026-12-21T14:27:17.125Z",
+      "outageMinutes": 235,
+      "tailMinutes": 222
+    },
+    {
+      "provider": "Twilio",
+      "name": "Issues Accessing the Plugins Tab in Flex Contact Center Settings",
+      "url": "https://stspg.io/nly4c3cv5drk",
+      "impact": "minor",
+      "startedAt": "2026-12-21T04:27:19.539-08:00",
+      "outageMinutes": 70,
+      "tailMinutes": 30
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Delays from Twilio to Multiple Networks in Brunei Darussalam",
+      "url": "https://stspg.io/d35vcrpqdpgf",
+      "impact": "minor",
+      "startedAt": "2026-12-21T03:52:29.803-08:00",
+      "outageMinutes": 210,
+      "tailMinutes": 101
+    },
+    {
+      "provider": "Twilio",
+      "name": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Multiple Countries",
+      "url": "https://stspg.io/d0yqhhtl965q",
+      "impact": "minor",
+      "startedAt": "2026-12-21T03:18:51.854-08:00",
+      "outageMinutes": 238,
+      "tailMinutes": 236
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender Type to Ooredoo Kuwait",
+      "url": "https://stspg.io/jhtxcb45g1zs",
+      "impact": "minor",
+      "startedAt": "2026-12-20T18:09:38.518-08:00",
+      "outageMinutes": 594,
+      "tailMinutes": 349
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Failures from a Subset of Twilio Long Codes to WOM Colombia",
+      "url": "https://stspg.io/dtjq2t9z2y02",
+      "impact": "minor",
+      "startedAt": "2026-12-20T04:56:40.157-08:00",
+      "outageMinutes": 490,
+      "tailMinutes": 119
+    },
+    {
+      "provider": "Cloudflare",
       "name": "Network Performance Issues in São Paulo, Brazil",
       "url": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c",
       "impact": "minor",
       "startedAt": "2026-12-19T19:35:20.033Z",
       "outageMinutes": 1218,
       "tailMinutes": 497
+    },
+    {
+      "provider": "Anthropic",
+      "name": "Some users unable to sign in with Apple on the Claude iOS app",
+      "url": "https://stspg.io/l42xrw8rf59h",
+      "impact": "minor",
+      "startedAt": "2026-12-19T17:55:43.002Z",
+      "outageMinutes": 2802,
+      "tailMinutes": 11
     },
     {
       "provider": "Cloudflare",
@@ -55,6 +118,15 @@
       "tailMinutes": 47
     },
     {
+      "provider": "Cloudflare",
+      "name": "Elevated R2 error rates in Europe",
+      "url": "https://www.cloudflarestatus.com/incidents/l5wiasj8yc5m",
+      "impact": "minor",
+      "startedAt": "2026-12-19T00:34:00.000Z",
+      "outageMinutes": 1107,
+      "tailMinutes": null
+    },
+    {
       "provider": "Anthropic",
       "name": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
       "url": "https://stspg.io/k6r9sjm5jcsg",
@@ -71,78 +143,6 @@
       "startedAt": "2026-12-18T03:20:10.069-08:00",
       "outageMinutes": 164,
       "tailMinutes": 29
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Increased latency and packet loss in Mumbai and New Delhi.",
-      "url": "https://www.cloudflarestatus.com/incidents/2m7q8p369qhi",
-      "impact": "minor",
-      "startedAt": "2026-12-18T06:34:29.812Z",
-      "outageMinutes": 20,
-      "tailMinutes": 13
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Receipt Delays from Twilio to Digitel Venezuela",
-      "url": "https://stspg.io/59xyznsg0shq",
-      "impact": "minor",
-      "startedAt": "2026-12-17T18:52:46.296-08:00",
-      "outageMinutes": 234,
-      "tailMinutes": 121
-    },
-    {
-      "provider": "Twilio",
-      "name": "Voice Log Archives Page Errors in Console",
-      "url": "https://stspg.io/7q3s6tbytb3j",
-      "impact": "minor",
-      "startedAt": "2026-12-17T17:36:33.695-08:00",
-      "outageMinutes": 100,
-      "tailMinutes": 48
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays from Twilio to Tigo Bolivia",
-      "url": "https://stspg.io/qfhm4c6zjtyl",
-      "impact": "minor",
-      "startedAt": "2026-12-17T14:55:46.145-08:00",
-      "outageMinutes": 449,
-      "tailMinutes": 99
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays from Twilio to Tigo Guatemala",
-      "url": "https://stspg.io/9xfjnrc1y70d",
-      "impact": "minor",
-      "startedAt": "2026-12-17T13:49:55.699-08:00",
-      "outageMinutes": 274,
-      "tailMinutes": 121
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Increased HTTP Response Times",
-      "url": "https://www.cloudflarestatus.com/incidents/kd9clyqk8rp5",
-      "impact": "minor",
-      "startedAt": "2026-12-17T17:15:05.364Z",
-      "outageMinutes": 1438,
-      "tailMinutes": null
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Network Performance Issues in Asia Pacific",
-      "url": "https://www.cloudflarestatus.com/incidents/yjleq6nkou95",
-      "impact": "minor",
-      "startedAt": "2026-12-17T12:29:27.673Z",
-      "outageMinutes": 1017,
-      "tailMinutes": 994
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Failures from Twilio Alphanumeric Sender IDs and Long Codes to Mobily Saudi Arabia",
-      "url": "https://stspg.io/mtdgzr8xq0pj",
-      "impact": "minor",
-      "startedAt": "2026-12-17T02:15:57.272-08:00",
-      "outageMinutes": 346,
-      "tailMinutes": 121
     }
   ]
 }
