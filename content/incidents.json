@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:07:17.800Z",
+  "updatedAt": "2026-12-22T20:27:23.068Z",
   "days": 90,
   "sources": [
     "Google Cloud",
@@ -9,6 +9,24 @@
     "Twilio"
   ],
   "outages": [
+    {
+      "provider": "GitHub",
+      "name": "Missing Code Scanning/Quality runs on some PRs",
+      "url": "https://stspg.io/zcn5640kpqlf",
+      "impact": "critical",
+      "startedAt": "2026-12-22T16:30:56.515Z",
+      "outageMinutes": 13,
+      "tailMinutes": 12
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Delays from Twilio to Lifecell Ukraine",
+      "url": "https://stspg.io/nbxphzzy1j6y",
+      "impact": "minor",
+      "startedAt": "2026-12-21T06:46:58.966-08:00",
+      "outageMinutes": 500,
+      "tailMinutes": 121
+    },
     {
       "provider": "Cloudflare",
       "name": "Increased HTTP Errors in Amsterdam",
@@ -125,24 +143,6 @@
       "startedAt": "2026-12-19T00:34:00.000Z",
       "outageMinutes": 1107,
       "tailMinutes": null
-    },
-    {
-      "provider": "Anthropic",
-      "name": "Elevated errors for Claude Mythos 5.2 and Claude Fable 5.2",
-      "url": "https://stspg.io/k6r9sjm5jcsg",
-      "impact": "major",
-      "startedAt": "2026-12-18T15:27:46.138Z",
-      "outageMinutes": 32,
-      "tailMinutes": 27
-    },
-    {
-      "provider": "Twilio",
-      "name": "Messaging Delivery Status Information Issues",
-      "url": "https://stspg.io/076m5t1rlvnj",
-      "impact": "minor",
-      "startedAt": "2026-12-18T03:20:10.069-08:00",
-      "outageMinutes": 164,
-      "tailMinutes": 29
     }
   ]
 }
