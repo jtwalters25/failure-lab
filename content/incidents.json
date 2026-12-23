@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T20:27:23.068Z",
+  "updatedAt": "2026-12-23T19:59:30.063Z",
   "days": 90,
   "sources": [
     "Google Cloud",
@@ -9,6 +9,51 @@
     "Twilio"
   ],
   "outages": [
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Failures from Twilio to SoftBank Japan",
+      "url": "https://stspg.io/72482bys4gf1",
+      "impact": "minor",
+      "startedAt": "2026-12-23T06:49:36.076-08:00",
+      "outageMinutes": 139,
+      "tailMinutes": 121
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Delays from Twilio to CTBC Brazil",
+      "url": "https://stspg.io/yb9sgm28kwqs",
+      "impact": "minor",
+      "startedAt": "2026-12-23T06:01:44.286-08:00",
+      "outageMinutes": 272,
+      "tailMinutes": 121
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "Increased latency and cache purge delays in London, UK",
+      "url": "https://www.cloudflarestatus.com/incidents/hbkppuwxmyjw",
+      "impact": "minor",
+      "startedAt": "2026-12-23T03:12:47.401Z",
+      "outageMinutes": 257,
+      "tailMinutes": 257
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "Durable Objects and Downstream Service Errors in Western North America",
+      "url": "https://www.cloudflarestatus.com/incidents/h3h17rt2ph5g",
+      "impact": "minor",
+      "startedAt": "2026-12-23T02:02:42.333Z",
+      "outageMinutes": 41,
+      "tailMinutes": 13
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "Cloudflare Email Sending Setup Issues",
+      "url": "https://www.cloudflarestatus.com/incidents/ajr2y78eq34b",
+      "impact": "minor",
+      "startedAt": "2026-12-22T21:01:56.301Z",
+      "outageMinutes": 65,
+      "tailMinutes": null
+    },
     {
       "provider": "GitHub",
       "name": "Missing Code Scanning/Quality runs on some PRs",
@@ -98,51 +143,6 @@
       "startedAt": "2026-12-19T17:55:43.002Z",
       "outageMinutes": 2802,
       "tailMinutes": 11
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "PagerDuty Alert Delivery Delays",
-      "url": "https://www.cloudflarestatus.com/incidents/t5adk43k0vij",
-      "impact": "minor",
-      "startedAt": "2026-12-19T14:46:32.464Z",
-      "outageMinutes": 62,
-      "tailMinutes": null
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays and Failures from Twilio to Celcom Malaysia",
-      "url": "https://stspg.io/ptnjcr3jkzml",
-      "impact": "minor",
-      "startedAt": "2026-12-18T22:42:19.545-08:00",
-      "outageMinutes": 597,
-      "tailMinutes": 115
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia",
-      "url": "https://stspg.io/5lmhy3mscgr3",
-      "impact": "minor",
-      "startedAt": "2026-12-18T21:39:49.047-08:00",
-      "outageMinutes": 491,
-      "tailMinutes": 93
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays from Twilio to Freedom Canada",
-      "url": "https://stspg.io/85xf77pxm995",
-      "impact": "minor",
-      "startedAt": "2026-12-18T20:53:57.776-08:00",
-      "outageMinutes": 53,
-      "tailMinutes": 47
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Elevated R2 error rates in Europe",
-      "url": "https://www.cloudflarestatus.com/incidents/l5wiasj8yc5m",
-      "impact": "minor",
-      "startedAt": "2026-12-19T00:34:00.000Z",
-      "outageMinutes": 1107,
-      "tailMinutes": null
     }
   ]
 }
