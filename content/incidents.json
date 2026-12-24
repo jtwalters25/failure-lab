@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T19:59:30.063Z",
+  "updatedAt": "2026-12-24T20:00:28.730Z",
   "days": 90,
   "sources": [
     "Google Cloud",
@@ -9,6 +9,33 @@
     "Twilio"
   ],
   "outages": [
+    {
+      "provider": "Cloudflare",
+      "name": "Increased HTTP 522 Errors in Frankfurt, Germany",
+      "url": "https://www.cloudflarestatus.com/incidents/dhbos9v47xo3",
+      "impact": "minor",
+      "startedAt": "2026-12-24T09:28:05.978Z",
+      "outageMinutes": 37,
+      "tailMinutes": 25
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Delays from Twilio to Zain Saudi Arabia",
+      "url": "https://stspg.io/30sm831pykhf",
+      "impact": "minor",
+      "startedAt": "2026-12-23T19:11:23.797-08:00",
+      "outageMinutes": 187,
+      "tailMinutes": 121
+    },
+    {
+      "provider": "Cloudflare",
+      "name": "Elevated errors when creating Workers with static assets",
+      "url": "https://www.cloudflarestatus.com/incidents/hv3mif375if3",
+      "impact": "minor",
+      "startedAt": "2026-12-24T02:15:52.838Z",
+      "outageMinutes": 21,
+      "tailMinutes": null
+    },
     {
       "provider": "Twilio",
       "name": "SMS Delivery Failures from Twilio to SoftBank Japan",
@@ -116,33 +143,6 @@
       "startedAt": "2026-12-20T18:09:38.518-08:00",
       "outageMinutes": 594,
       "tailMinutes": 349
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Failures from a Subset of Twilio Long Codes to WOM Colombia",
-      "url": "https://stspg.io/dtjq2t9z2y02",
-      "impact": "minor",
-      "startedAt": "2026-12-20T04:56:40.157-08:00",
-      "outageMinutes": 490,
-      "tailMinutes": 119
-    },
-    {
-      "provider": "Cloudflare",
-      "name": "Network Performance Issues in São Paulo, Brazil",
-      "url": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c",
-      "impact": "minor",
-      "startedAt": "2026-12-19T19:35:20.033Z",
-      "outageMinutes": 1218,
-      "tailMinutes": 497
-    },
-    {
-      "provider": "Anthropic",
-      "name": "Some users unable to sign in with Apple on the Claude iOS app",
-      "url": "https://stspg.io/l42xrw8rf59h",
-      "impact": "minor",
-      "startedAt": "2026-12-19T17:55:43.002Z",
-      "outageMinutes": 2802,
-      "tailMinutes": 11
     }
   ]
 }
