@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T20:00:28.730Z",
+  "updatedAt": "2026-12-25T19:56:08.127Z",
   "days": 90,
   "sources": [
     "Google Cloud",
@@ -9,6 +9,24 @@
     "Twilio"
   ],
   "outages": [
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Receipt Delays from Twilio to Orange Burkina Faso",
+      "url": "https://stspg.io/7xnv8f2rkzw0",
+      "impact": "minor",
+      "startedAt": "2026-12-25T06:39:26.663-08:00",
+      "outageMinutes": 270,
+      "tailMinutes": 147
+    },
+    {
+      "provider": "Twilio",
+      "name": "SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
+      "url": "https://stspg.io/kqj5zqymg5q8",
+      "impact": "minor",
+      "startedAt": "2026-12-24T07:03:43.253-08:00",
+      "outageMinutes": 1257,
+      "tailMinutes": 1053
+    },
     {
       "provider": "Cloudflare",
       "name": "Increased HTTP 522 Errors in Frankfurt, Germany",
@@ -125,24 +143,6 @@
       "startedAt": "2026-12-21T03:52:29.803-08:00",
       "outageMinutes": 210,
       "tailMinutes": 101
-    },
-    {
-      "provider": "Twilio",
-      "name": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Multiple Countries",
-      "url": "https://stspg.io/d0yqhhtl965q",
-      "impact": "minor",
-      "startedAt": "2026-12-21T03:18:51.854-08:00",
-      "outageMinutes": 238,
-      "tailMinutes": 236
-    },
-    {
-      "provider": "Twilio",
-      "name": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender Type to Ooredoo Kuwait",
-      "url": "https://stspg.io/jhtxcb45g1zs",
-      "impact": "minor",
-      "startedAt": "2026-12-20T18:09:38.518-08:00",
-      "outageMinutes": 594,
-      "tailMinutes": 349
     }
   ]
 }
